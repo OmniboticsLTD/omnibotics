@@ -34,7 +34,7 @@
 
 ## About OMNIBOTICS LTD
 
-OMNIBOTICS LTD is a London-based embodied AI and robotics company (Company No. 17431902) dedicated to advancing embodied intelligence through large-scale real-world multimodal datasets, vertical Vision-Language-Action (VLA) model training, and modular robotics. Our organization profile covers our core business pillars—including 27,000+ hours of real-robot teleoperation and egocentric (EGO) datasets, vertical VLA policy training, and our modular consumer companion robot Moppy—alongside our featured repository ([omnibotics](https://github.com/OmniboticsLTD/omnibotics)), enterprise data licensing, and global contact channels.
+OMNIBOTICS LTD is a London-based embodied AI and robotics company (Company No. 17431902) dedicated to advancing embodied intelligence through large-scale real-world multimodal datasets, vertical Vision-Language-Action (VLA) model training, and modular robotics. Our organization profile covers our core business pillars—including 27,000+ hours of real-robot teleoperation and egocentric (EGO) datasets, vertical VLA policy training, and our modular consumer companion robot Moppy—alongside our featured repository (omnibotics-embodied-datasets), enterprise data licensing, and global contact channels.
 
 ---
 
