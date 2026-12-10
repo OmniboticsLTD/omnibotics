@@ -1,0 +1,20 @@
+lerobot/
+├── data/
+│   └── chunk-000/
+│       ├── episode_000000.parquet
+├── meta/
+│   ├── info.json
+│   ├── tasks.jsonl
+│   ├── episodes.jsonl
+│   └── episodes_stats.jsonl
+└── videos/
+    └── chunk-000/
+        └── observation.images.hand_left/
+            ├── episode_000000.mp4
+        └── observation.images.hand_right/
+            ├── episode_000000.mp4
+        └── observation.images.head/
+            ├── episode_000000.mp4
+├── metadata.json
+├── parameters/
+│   ├── biped_s49.urdf

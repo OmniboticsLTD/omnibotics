@@ -132,19 +132,23 @@ The EGO first-person data cover four scene categories: **Household, Industrial, 
 
 ### 2.4 Demo Videos
 
-> The two slots below will show representative clips of real-robot teleoperation and first-person recording; the placeholder posters will be replaced once the original videos are provided.
+**Real-robot teleoperation demo clips**
 
-**Real-robot teleoperation demo clip**
+Five representative one-take teleoperation clips have been provided, covering catering, sorting, household chores, shelf stocking, and assembly. Because the full-resolution files are 68–196 MB each and exceed the GitHub file-size limit, they are hosted externally rather than committed to Git; compressed web previews and download links will be added here once the hosting URLs are available.
 
-![Robot demo clip placeholder](assets/video/robot-demo.png)
-
-Raw single-arm / dual-arm robot operation clips, each 5–20 seconds and shot in one take, showing teleoperation tasks such as grasping, assembly, sorting, and tidying.
+| Scene | Source file | Approx. size |
+| --- | --- | ---: |
+| Catering / food service | `餐饮场景.mp4` | 67.9 MB |
+| Sorting | `分拣场景.mp4` | 189.7 MB |
+| Household chores | `家政场景.mp4` | 171.3 MB |
+| Shelf stocking / merchandise arrangement | `理货场景.mp4` | 193.1 MB |
+| Assembly | `装配场景.mp4` | 196.4 MB |
 
 **EGO first-person demo clip**
 
-![EGO first-person clip placeholder](assets/video/ego-egocentric.png)
+> EGO first-person clips from the data-collection glove, handheld cameras, and spatial capture (10–30 seconds each, covering home, office, factory, and shop scenes) are not yet provided; the placeholder poster below will be replaced once the clips and hosting links are available.
 
-First-person clips from the data-collection glove, handheld cameras, and spatial capture, each 10–30 seconds, showing home, office, factory, and shop scenes from the first-person view.
+![EGO first-person clip placeholder](assets/video/ego-egocentric.png)
 
 ---
 
@@ -188,15 +192,21 @@ The real-robot teleoperation data cover **16 configurations**, all collected at 
 
 **Configuration photos**
 
-> The slot below will show on-site photos of the 16 configurations (robot body, end effector, and workbench), corresponding row by row to the configuration table above; the placeholder image will be replaced once photos are provided.
+The two end-effectors used across the real-robot configurations are shown below: a dexterous hand with a wrist-mounted camera (left) and a parallel gripper (right). Additional per-configuration photos (robot body, end effector, and workbench) will be added as they are provided.
 
-![Configuration photos placeholder](assets/configs/config-strip.png)
+| Dexterous hand with wrist camera | Parallel gripper |
+| --- | --- |
+| ![Dexterous hand with wrist camera](assets/configs/dexterous-hand.jpg) | ![Parallel gripper](assets/configs/parallel-gripper.jpg) |
 
 **Collection sites**
 
-> The slot below will show photos of the teleoperation site, wearable / handheld collection site, and teaching-space collection site; the placeholder image will be replaced once photos are provided.
+Representative teleoperation and collection scenes: retail-shelf picking, tabletop manipulation, parcel sorting on a conveyor, and household tabletop tasks.
 
-![Collection site placeholder](assets/collection/collection-site.png)
+| Retail shelf (daily consumer goods) | Tabletop manipulation |
+| --- | --- |
+| ![Teleoperation at a retail shelf](assets/collection/teleop-retail.jpg) | ![Tabletop manipulation with a VR headset](assets/collection/teleop-tabletop.jpg) |
+| Parcel sorting and conveyor handling | Household tabletop tasks |
+| ![Parcel sorting on a conveyor](assets/collection/parcel-sorting.jpg) | ![Household tabletop operation](assets/collection/household-tabletop.jpg) |
 
 **Task catalog**
 
@@ -279,11 +289,9 @@ Data field specifications, units, coordinate-system definitions, sampling alignm
 
 Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). To request free raw evaluation samples (HDF5 / LeRobot format) or custom data collection, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
 
-> The slot below will show a preview of the sample data pack; sample data packs and the download entry will be opened at the official release.
+A sanitized **LeRobot v2.1 schema example** for one real-robot episode (KUAVO 4Pro, 30 fps, 3 head/wrist cameras at 848×480, 20-dimensional state/action) is available in [`data/sample-lerobot/`](data/sample-lerobot/README.md). It includes `info.json`, task/episode metadata, the episode parquet, and the robot URDF.
 
-![Sample pack preview placeholder](assets/sample/sample-placeholder.png)
-
-The sample pack is planned to contain one complete record each of: gripper configuration, dexterous-hand configuration, data-collection glove, and EGO-EXO, preserving the original directory structure.
+The full sample pack is planned to contain one complete record each of: gripper configuration, dexterous-hand configuration, data-collection glove, and EGO-EXO, preserving the original directory structure. Episode videos and the ROS bag are not committed because of their size and internal metadata; they are distributed on request through the contact channels above. The sample download entry will be opened at the official release.
 
 ---
 
@@ -305,5 +313,6 @@ The official English and Chinese dataset names, author and institution attributi
 | --- | --- |
 | [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 108 detailed task entries of the real-robot teleoperation data: configuration, arm type, end effector, scene hierarchy, task episodes, reference duration, average episode duration (s), frame rate, cameras, resolution, force/tactile sensing |
 | [data/ego-catalog.csv](data/ego-catalog.csv) | All 8 EGO collection projects: scene coverage, collection setup, task episodes, reference duration, and average episode duration |
+| [data/sample-lerobot/](data/sample-lerobot/README.md) | Sanitized LeRobot v2.1 single-episode schema example: `info.json`, task/episode metadata, episode parquet, and robot URDF; large videos and ROS bag excluded |
 | [data/task-summary-robot.csv](data/task-summary-robot.csv) | Real-robot teleoperation task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 66 task combinations |
 | [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 9 task combinations |
