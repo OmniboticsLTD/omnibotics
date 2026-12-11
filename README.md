@@ -258,11 +258,11 @@ Data field specifications, units, coordinate-system definitions, sampling alignm
 
 **Commercial Licensing & Sample Requests**
 
-Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). To request free raw evaluation samples (HDF5 / LeRobot format) or custom data collection, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
+Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). To request evaluation samples in LeRobot or ROS bag format, or custom data collection, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
 
-A sanitized **LeRobot v2.1 schema example** for one real-robot episode (KUAVO 4Pro, 30 fps, 3 head/wrist cameras at 848×480, 20-dimensional state/action) is available in [`data/sample-lerobot/`](data/sample-lerobot/README.md). It includes `info.json`, task/episode metadata, the episode parquet, and the robot URDF.
+A **LeRobot v2.1 sample** for one real-robot episode (KUAVO 4Pro, 30 fps, 3 head/wrist cameras at 848×480, 20-dimensional state/action) is available in [`data/sample-lerobot/`](data/sample-lerobot/README.md). It includes `info.json`, task/episode metadata, the episode parquet, the robot URDF, and three face-blurred camera videos.
 
-The full sample pack is planned to contain one complete record each of: gripper configuration, dexterous-hand configuration, data-collection glove, and EGO-EXO, preserving the original directory structure. Episode videos and the ROS bag are not committed because of their size and internal metadata; they are distributed on request through the contact channels above. The sample download entry will be opened at the official release.
+The ROS bag sample is documented in [`data/sample-rosbag/`](data/sample-rosbag/README.md). The raw `.bag` file is not committed because it is approximately 1.23 GB and contains collection metadata; it is distributed on request after review. HDF5, data-glove, and EGO-EXO samples are not yet included in this repository.
 
 ---
 
@@ -284,6 +284,7 @@ The official English and Chinese dataset names, author and institution attributi
 | --- | --- |
 | [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 108 detailed task entries of the real-robot teleoperation data: configuration, arm type, end effector, scene hierarchy, task episodes, reference duration, average episode duration (s), frame rate, cameras, resolution, force/tactile sensing |
 | [data/ego-catalog.csv](data/ego-catalog.csv) | All 8 EGO collection projects: scene coverage, collection setup, task episodes, reference duration, and average episode duration |
-| [data/sample-lerobot/](data/sample-lerobot/README.md) | Sanitized LeRobot v2.1 single-episode schema example: `info.json`, task/episode metadata, episode parquet, and robot URDF; large videos and ROS bag excluded |
+| [data/sample-lerobot/](data/sample-lerobot/README.md) | LeRobot v2.1 single-episode sample: `info.json`, task/episode metadata, episode parquet, robot URDF, and three face-blurred camera videos; original root metadata excluded |
+| [data/sample-rosbag/](data/sample-rosbag/README.md) | ROS bag sample request documentation; the approximately 1.23 GB raw bag is distributed on request and is not committed to Git |
 | [data/task-summary-robot.csv](data/task-summary-robot.csv) | Real-robot teleoperation task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 66 task combinations |
 | [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 9 task combinations |

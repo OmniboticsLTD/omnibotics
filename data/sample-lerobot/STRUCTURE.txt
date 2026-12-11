@@ -1,20 +1,22 @@
 lerobot/
 ├── data/
 │   └── chunk-000/
-│       ├── episode_000000.parquet
+│       └── episode_000000.parquet
 ├── meta/
 │   ├── info.json
 │   ├── tasks.jsonl
 │   ├── episodes.jsonl
 │   └── episodes_stats.jsonl
+├── parameters/
+│   └── biped_s49.urdf
 └── videos/
     └── chunk-000/
-        └── observation.images.hand_left/
-            ├── episode_000000.mp4
+        ├── observation.images.head/
+        │   └── episode_000000.mp4
+        ├── observation.images.hand_left/
+        │   └── episode_000000.mp4
         └── observation.images.hand_right/
-            ├── episode_000000.mp4
-        └── observation.images.head/
-            ├── episode_000000.mp4
-├── metadata.json
-├── parameters/
-│   ├── biped_s49.urdf
+            └── episode_000000.mp4
+
+# Not committed:
+# metadata.json — internal identifiers, timestamps, project/site names, and customer-specific labels; available under evaluation agreement.
