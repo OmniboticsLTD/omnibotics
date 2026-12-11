@@ -147,10 +147,6 @@ The EGO first-person data cover four scene categories: **Household, Industrial, 
 </tr>
 </table>
 
-**EGO first-person demo clip**
-
-![EGO first-person clip placeholder](assets/video/ego-egocentric.png)
-
 ---
 
 ## 3. Real-Robot Configurations and Collection Setup
