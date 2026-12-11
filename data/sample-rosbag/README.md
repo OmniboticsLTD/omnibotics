@@ -23,4 +23,4 @@ To request this sample, contact **data@omnibotics.ai** or **tech@omnibotics.ai**
 
 OMNIBOTICS will review the request and provide the download link or an approved export. The review and delivery timeline is confirmed by the data team after the request is received.
 
-The raw bag and its original collection metadata are not included in this public Git repository. A sanitized or otherwise approved version may be provided under the evaluation agreement.
+The raw bag and its original collection metadata are not committed to this public Git repository. The original package, an approved export, or a sanitized version may be provided under the evaluation agreement.

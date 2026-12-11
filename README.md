@@ -250,7 +250,7 @@ The detailed entry counts, task episodes, reference duration, and average episod
 - Force/tactile data: configurations with force sensing include six-axis force / gripping force collection; KUAVO has no force sensing.
 - Hand-action synchronization: the data-collection glove / V3 records human-hand actions and force/tactile signals.
 
-Data field specifications, units, coordinate-system definitions, sampling alignment, and the real directory structure will be provided together with the official dataset release.
+The single-episode LeRobot sample in Section 7 includes the actual feature names, tensor shapes, camera intrinsics/extrinsics, language fields, and directory structure. A complete field dictionary, coordinate-system conventions, time-alignment rules, and annotation specification will be provided with the official dataset release.
 
 ---
 
@@ -258,7 +258,7 @@ Data field specifications, units, coordinate-system definitions, sampling alignm
 
 **Commercial Licensing & Sample Requests**
 
-Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). To request evaluation samples in LeRobot or ROS bag format, or custom data collection, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
+Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). The LeRobot preview below is available directly. For the ROS bag, larger evaluation samples, custom data collection, or an approved download link, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
 
 A **LeRobot v2.1 sample** for one real-robot episode (KUAVO 4Pro, 30 fps, 3 head/wrist cameras at 848×480, 20-dimensional state/action) is available in [`data/sample-lerobot/`](data/sample-lerobot/README.md). It includes the original `metadata.json`, `info.json`, task/episode metadata, the episode parquet, the robot URDF, and three face-blurred camera videos.
 
@@ -268,7 +268,7 @@ The ROS bag sample is documented in [`data/sample-rosbag/`](data/sample-rosbag/R
 
 ## 8. License
 
-This repository currently serves as a dataset introduction framework. The data usage license and copyright terms are subject to the company's written agreement at the official release; the license type, commercial-use terms, application procedure, and redistribution rules will be specified in this section and in the [`LICENSE`](LICENSE) file at that time.
+This repository provides the public dataset catalog, documentation, and sample files. The data usage license and copyright terms for the full dataset are subject to the company's written agreement at the official release; the license type, commercial-use terms, application procedure, and redistribution rules will be specified in this section and in the [`LICENSE`](LICENSE) file at that time.
 
 ---
 
