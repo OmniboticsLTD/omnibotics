@@ -116,21 +116,7 @@ The EGO first-person data cover four scene categories: **Household, Industrial, 
 | Data-collection glove | Industrial / Service / Household | Factory; pharmacy & healthcare; household chores; education & training; retail & consumer goods | Production workshop; assembly line; pharmacy; household tidying; toy house; supermarket | 5,736 | 86.67 |
 | Data-collection glove V3 | Industrial / Service / Household | Factory; office setting; pharmacy & healthcare; household chores; education & training; retail & consumer goods | Production workshop; office; pharmacy; home; toy house; supermarket | 556 | 4.31 |
 
-### 2.3 Scene Photo Wall
-
-> The four slots below will show real photos of each scene category; the placeholder images will be replaced one by one once the original photos are provided.
-
-| Household scenes | Industrial scenes |
-| --- | --- |
-| ![Household scene placeholder](assets/scenes/life.png) | ![Industrial scene placeholder](assets/scenes/industry.png) |
-| Home, living room, dining room, study, tidying & storage, cooking and housework, etc. | Production workshop, assembly line, packaging line, sorting station, logistics warehouse, etc. |
-
-| Service scenes | Education scenes |
-| --- | --- |
-| ![Service scene placeholder](assets/scenes/service.png) | ![Education scene placeholder](assets/scenes/education.png) |
-| Supermarket retail, pharmacy & healthcare, convenience repair, creative workshop, etc. | School teaching space, block building, handcraft workshop, puzzle-based operation, etc. |
-
-### 2.4 Demo Videos
+### 2.3 Demo Videos
 
 <table>
 <tr>
