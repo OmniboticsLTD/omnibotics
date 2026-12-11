@@ -239,18 +239,6 @@ The detailed entry counts, task episodes, reference duration, and average episod
 - Real-robot teleoperation task combination summary (66 task combinations covering 108 detailed entries): [data/task-summary-robot.csv](data/task-summary-robot.csv)
 - EGO task combination summary (9 task combinations covering 12 detailed entries of the glove / V3): [data/task-summary-ego.csv](data/task-summary-ego.csv)
 
-**Task thumbnails**
-
-> The slots below will show single-frame thumbnails of representative tasks; the placeholder images will be replaced one by one once task videos / single frames are provided.
-
-| Household tidying & storage | Cleaning & sweeping | Dining & kitchen operations |
-| --- | --- | --- |
-| ![Task thumbnail placeholder 01](assets/gallery/task-thumb-01.png) | ![Task thumbnail placeholder 02](assets/gallery/task-thumb-02.png) | ![Task thumbnail placeholder 03](assets/gallery/task-thumb-03.png) |
-
-| Object grasping & stocking | Assembly & loading/unloading | Sorting & carrying |
-| --- | --- | --- |
-| ![Task thumbnail placeholder 04](assets/gallery/task-thumb-04.png) | ![Task thumbnail placeholder 05](assets/gallery/task-thumb-05.png) | ![Task thumbnail placeholder 06](assets/gallery/task-thumb-06.png) |
-
 ---
 
 ## 6. Collection Modalities and Data Organization
