@@ -134,24 +134,24 @@ The EGO first-person data cover four scene categories: **Household, Industrial, 
 
 **Real-robot teleoperation demo clips**
 
-Five representative one-take teleoperation clips are shown below as short looped GIF previews (about 6 s, 480p). The full-resolution source videos are 68–196 MB each and exceed the GitHub file-size limit, so they are hosted externally; download links will be added once the hosting URLs are available.
+Five representative one-take teleoperation clips are shown below as looped GIF previews (480p, 7–14.5 s). Each clip covers one complete key action—pick/place, scan/transfer, or assembly—rather than only a short excerpt. The full-resolution source videos are 68–196 MB each and exceed GitHub's 100 MB file-size limit, so they are not committed to this repository.
 
 <table>
 <tr>
-<td align="center"><img src="assets/video/catering.gif" width="320" alt="Catering scene teleoperation demo"><br>Catering / food service</td>
-<td align="center"><img src="assets/video/sorting.gif" width="320" alt="Sorting scene teleoperation demo"><br>Sorting</td>
+<td align="center"><img src="assets/video/catering.gif" width="320" alt="Catering scene teleoperation demo"><br>Catering / food service · 10 s</td>
+<td align="center"><img src="assets/video/sorting.gif" width="320" alt="Sorting scene teleoperation demo"><br>Sorting · 14.5 s</td>
 </tr>
 <tr>
-<td align="center"><img src="assets/video/household.gif" width="320" alt="Household chores teleoperation demo"><br>Household chores</td>
-<td align="center"><img src="assets/video/shelf-stocking.gif" width="320" alt="Shelf stocking teleoperation demo"><br>Shelf stocking</td>
+<td align="center"><img src="assets/video/household.gif" width="320" alt="Household chores teleoperation demo"><br>Household chores · 8 s</td>
+<td align="center"><img src="assets/video/shelf-stocking.gif" width="320" alt="Shelf stocking teleoperation demo"><br>Shelf stocking · 10 s</td>
 </tr>
 <tr>
-<td align="center"><img src="assets/video/assembly.gif" width="320" alt="Assembly teleoperation demo"><br>Assembly</td>
+<td align="center"><img src="assets/video/assembly.gif" width="320" alt="Assembly teleoperation demo"><br>Assembly · 7 s</td>
 <td></td>
 </tr>
 </table>
 
-Full-resolution source files (external hosting, links pending): `餐饮场景.mp4` (67.9 MB), `分拣场景.mp4` (189.7 MB), `家政场景.mp4` (171.3 MB), `理货场景.mp4` (193.1 MB), `装配场景.mp4` (196.4 MB).
+Full-resolution source files (not committed because each exceeds GitHub's 100 MB file-size limit): `餐饮场景.mp4` (67.9 MB), `分拣场景.mp4` (189.7 MB), `家政场景.mp4` (171.3 MB), `理货场景.mp4` (193.1 MB), `装配场景.mp4` (196.4 MB).
 
 **EGO first-person demo clip**
 
