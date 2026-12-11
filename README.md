@@ -134,16 +134,16 @@ The EGO first-person data cover four scene categories: **Household, Industrial, 
 
 **Real-robot teleoperation demo clips**
 
-Five representative one-take teleoperation clips are shown below as looped GIF previews (480p, 7–14.5 s). Each clip covers one complete key action—pick/place, scan/transfer, or assembly—rather than only a short excerpt. The full-resolution source videos are 68–196 MB each and exceed GitHub's 100 MB file-size limit, so they are not committed to this repository.
+Five representative one-take teleoperation clips are shown below as looped GIF previews (420–480p, 7–16 s). Each clip covers the full task chain, including repeated placements where applicable, rather than only a short excerpt. The full-resolution source videos are 68–196 MB each and exceed GitHub's 100 MB file-size limit, so they are not committed to this repository.
 
 <table>
 <tr>
-<td align="center"><img src="assets/video/catering.gif" width="320" alt="Catering scene teleoperation demo"><br>Catering / food service · 10 s</td>
-<td align="center"><img src="assets/video/sorting.gif" width="320" alt="Sorting scene teleoperation demo"><br>Sorting · 14.5 s</td>
+<td align="center"><img src="assets/video/catering.gif" width="320" alt="Catering scene teleoperation demo"><br>Catering / food service · spoon into sink, pot onto stove · 16.5 s</td>
+<td align="center"><img src="assets/video/sorting.gif" width="320" alt="Sorting scene teleoperation demo"><br>Sorting · scan and conveyor transfer · 16 s</td>
 </tr>
 <tr>
 <td align="center"><img src="assets/video/household.gif" width="320" alt="Household chores teleoperation demo"><br>Household chores · 8 s</td>
-<td align="center"><img src="assets/video/shelf-stocking.gif" width="320" alt="Shelf stocking teleoperation demo"><br>Shelf stocking · 10 s</td>
+<td align="center"><img src="assets/video/shelf-stocking.gif" width="320" alt="Shelf stocking teleoperation demo"><br>Shelf stocking · two placement cycles · 16 s</td>
 </tr>
 <tr>
 <td align="center"><img src="assets/video/assembly.gif" width="320" alt="Assembly teleoperation demo"><br>Assembly · 7 s</td>
