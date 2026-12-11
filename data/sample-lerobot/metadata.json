@@ -1,0 +1,93 @@
+{
+    "episode_id": "A10-A15-I-L-03-TQ_18_01-p4_333-leju_claw-20260614172329-200049-b80e37-v003",
+    "scene_name": "工业制造-I",
+    "sub_scene_name": "流水线上料-03",
+    "init_scene_text": "流水线上料",
+    "english_init_scene_text": "Water line",
+    "task_name": "拖鞋整理",
+    "english_task_name": "TQ 18 01",
+    "sn_code": "p4-333",
+    "data_type": "常规",
+    "episode_status": "approved",
+    "data_gen_mode": "real_machine",
+    "sn_name": "乐聚机器人",
+    "dataId": "2066089327799681024",
+    "label_info": {
+        "action_config": [
+            {
+                "start_frame": 0,
+                "end_frame": 206,
+                "timestamp_utc": "2026-06-14T17:23:30.114+08:00",
+                "is_mistake": false,
+                "skill": "capture",
+                "action_text": "用左手抓取第一只拖鞋",
+                "english_action_text": "grab your first slipper with your left hand"
+            },
+            {
+                "start_frame": 206,
+                "end_frame": 318,
+                "timestamp_utc": "2026-06-14T17:23:37.003+08:00",
+                "is_mistake": false,
+                "skill": "capture",
+                "action_text": "用右手抓取第二只拖鞋",
+                "english_action_text": "grab the second slipper with your right hand"
+            },
+            {
+                "start_frame": 318,
+                "end_frame": 469,
+                "timestamp_utc": "2026-06-14T17:23:40.551+08:00",
+                "is_mistake": false,
+                "skill": "insert",
+                "action_text": "调整两只拖鞋位置将一只拖鞋平稳插入另一只拖鞋内",
+                "english_action_text": "repositioning two slippers and smoothing one slipper into the other"
+            },
+            {
+                "start_frame": 469,
+                "end_frame": 694,
+                "timestamp_utc": "2026-06-14T17:23:45.314+08:00",
+                "is_mistake": false,
+                "skill": "placement",
+                "action_text": "将嵌套好的拖鞋放在桌面上",
+                "english_action_text": "put your embedded slippers on the desktop"
+            },
+            {
+                "start_frame": 694,
+                "end_frame": 799,
+                "timestamp_utc": "2026-06-14T17:23:52.436+08:00",
+                "is_mistake": false,
+                "skill": "capture",
+                "action_text": "用左手抓取第一只拖鞋",
+                "english_action_text": "grab your first slipper with your left hand"
+            },
+            {
+                "start_frame": 799,
+                "end_frame": 938,
+                "timestamp_utc": "2026-06-14T17:23:56.960+08:00",
+                "is_mistake": false,
+                "skill": "capture",
+                "action_text": "用右手抓取第二只拖鞋",
+                "english_action_text": "grab the second slipper with your right hand"
+            },
+            {
+                "start_frame": 938,
+                "end_frame": 1138,
+                "timestamp_utc": "2026-06-14T17:24:00.244+08:00",
+                "is_mistake": false,
+                "skill": "insert",
+                "action_text": "调整两只拖鞋位置将一只拖鞋平稳插入另一只拖鞋内",
+                "english_action_text": "repositioning two slippers and smoothing one slipper into the other"
+            },
+            {
+                "start_frame": 1138,
+                "end_frame": 1372,
+                "timestamp_utc": "2026-06-14T17:24:06.696+08:00",
+                "is_mistake": false,
+                "skill": "placement",
+                "action_text": "将嵌套好的拖鞋放在桌面上",
+                "english_action_text": "put your embedded slippers on the desktop"
+            }
+        ],
+        "key_frame": []
+    },
+    "total_frames": 1373
+}

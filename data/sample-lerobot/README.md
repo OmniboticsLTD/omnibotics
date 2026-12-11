@@ -24,6 +24,7 @@ The episode task is a generic household tidying task (slipper arrangement). The 
 sample-lerobot/
 ├── README.md
 ├── STRUCTURE.txt
+├── metadata.json
 ├── data/
 │   └── chunk-000/
 │       └── episode_000000.parquet
@@ -49,7 +50,5 @@ sample-lerobot/
 The operator's face is visible at the right edge of the left-wrist camera in two short intervals. Those regions were mosaicked from the original video. The head and right-wrist streams did not contain a confirmed operator face in this episode, so no mosaic was applied to robot parts, objects, or background regions.
 
 ## Files not included
-
-The original root-level `metadata.json` is not committed because it contains internal data/device/task identifiers, precise timestamps, collection-site and project names, and customer-specific task labels. It can be provided under the evaluation agreement if the company approves its release.
 
 The ROS bag sample is documented separately in [`../sample-rosbag/`](../sample-rosbag/README.md) and is distributed on request because of its size and collection metadata. HDF5, data-glove, and EGO-EXO samples are not yet included in this repository.
