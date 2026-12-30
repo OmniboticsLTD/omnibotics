@@ -1,6 +1,6 @@
 # AR5 Raw Per-Frame Sample
 
-This directory documents the raw per-frame export sample. The archive is approximately **6.8 GB** of files (about **6.9 GB** as a stored ZIP), so it is not committed to Git; it is distributed as a single ZIP through the Hugging Face sample repository.
+This directory documents the raw per-frame export sample. The extracted files total approximately **6.8 GiB** across 123,606 files and are shipped as a single stored ZIP of **7.15 GB (7,149,309,096 bytes)**, so the package is not committed to Git; it is distributed through the Hugging Face sample repository.
 
 **Download:** [sample-ar5-raw-frames.zip](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples/resolve/main/sample-ar5-raw-frames.zip)
 
@@ -15,7 +15,7 @@ This directory documents the raw per-frame export sample. The archive is approxi
 | Sampling | Arm joints and Cartesian pose 90 Hz, RH56 finger angles 30 Hz (degrees), touch channels 30 Hz, arm/hand commands event-driven |
 | Calibration | Per-episode `realsense_calib.txt` (device info, stream profiles, intrinsics/extrinsics) and a repository-level `ar5_双臂_extrinsic.json` (left/right arm base and head camera transforms, unit: mm) |
 | Annotation | One task JSON per task with the Chinese action description, object list and step list; no per-frame label ranges |
-| Size | 6.8 GB raw, 123,606 files (61,741 JPEG + 61,722 PNG + 143 CSV/JSON/TXT) |
+| Size | 6.8 GiB raw (123,606 files: 61,741 JPEG + 61,722 PNG + 143 CSV/JSON/TXT); 7.15 GB as a stored ZIP |
 
 ## Tasks
 
