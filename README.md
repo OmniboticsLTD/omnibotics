@@ -258,11 +258,21 @@ The single-episode LeRobot sample in Section 7 includes the actual feature names
 
 **Commercial Licensing & Sample Requests**
 
-Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). The LeRobot preview below is available directly. For the ROS bag, larger evaluation samples, custom data collection, or an approved download link, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
+Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). The three sample packages below are hosted on **Hugging Face** and can be downloaded directly. For larger evaluation samples, custom data collection, or an approved download link, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
 
-A **LeRobot v2.1 sample** for one real-robot episode (KUAVO 4Pro, 30 fps, 3 head/wrist cameras at 848×480, 20-dimensional state/action) is available in [`data/sample-lerobot/`](data/sample-lerobot/README.md). It includes the original `metadata.json`, `info.json`, task/episode metadata, the episode parquet, the robot URDF, and three face-blurred camera videos.
+**Hugging Face sample repository:** [`Omnibotics-data/omnibotics-samples`](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples)
 
-The ROS bag sample is documented in [`data/sample-rosbag/`](data/sample-rosbag/README.md). The raw `.bag` file is not committed because it is approximately 1.23 GB and contains collection metadata; it is distributed on request after review. HDF5, data-glove, and EGO-EXO samples are not yet included in this repository.
+| Sample | Format | Contents | Size |
+| --- | --- | --- | --- |
+| [`sample-lerobot/`](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples/tree/main/sample-lerobot) | LeRobot v2.1 | One real-robot episode (KUAVO 4Pro, 1,373 frames at 30 fps, 3 head/wrist RGB cameras at 848×480, 20-dimensional state/action), with the original `metadata.json`, `info.json`, task/episode metadata, episode parquet, robot URDF and three face-blurred videos | ~46 MB |
+| [`sample-rosbag/`](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples/tree/main/sample-rosbag) | ROS 1 bag | One episode of fast-moving-consumer-goods loading (KUAVO 4Pro + LinkerHand L6, 69.7 s, 152,909 messages across 33 topics): three RGB-D cameras at 30 fps, hand state/command/tactile and 6-axis force at 30 Hz, 500 Hz proprioception with IMU | ~1.3 GB |
+| [`sample-ar5-raw-frames.zip`](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples/resolve/main/sample-ar5-raw-frames.zip) | Raw per-frame export (ZIP) | AR5 dual-arm platform with RH56F1 dexterous hands: 2 tasks × 5 takes, 30 fps 640×480 RGB + 16-bit depth, 90 Hz arm joints and Cartesian pose, 30 Hz hand angles and tactile, plus per-episode calibration files | ~6.9 GB |
+
+The LeRobot sample can also be browsed directly in this repository at [`data/sample-lerobot/`](data/sample-lerobot/README.md). The ROS bag and the AR5 raw-frame export are far above the 100 MB per-file Git limit, so their canonical download location is the Hugging Face repository above; this repository keeps their documentation in [`data/sample-rosbag/`](data/sample-rosbag/README.md) and [`data/sample-ar5-raw-frames/`](data/sample-ar5-raw-frames/README.md).
+
+The AR5 archive keeps the original UTF-8 file names, including Chinese task and sensor names. Extract it with 7-Zip, macOS Archive Utility or `unzip`; Windows Explorer may mangle the Chinese names.
+
+HDF5, data-glove, and EGO-EXO samples are not yet included in this repository.
 
 ---
 
@@ -284,7 +294,8 @@ The official English and Chinese dataset names, author and institution attributi
 | --- | --- |
 | [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 108 detailed task entries of the real-robot teleoperation data: configuration, arm type, end effector, scene hierarchy, task episodes, reference duration, average episode duration (s), frame rate, cameras, resolution, force/tactile sensing |
 | [data/ego-catalog.csv](data/ego-catalog.csv) | All 8 EGO collection projects: scene coverage, collection setup, task episodes, reference duration, and average episode duration |
-| [data/sample-lerobot/](data/sample-lerobot/README.md) | LeRobot v2.1 single-episode sample: original `metadata.json`, `info.json`, task/episode metadata, episode parquet, robot URDF, and three face-blurred camera videos |
-| [data/sample-rosbag/](data/sample-rosbag/README.md) | ROS bag sample request documentation; the approximately 1.23 GB raw bag is distributed on request and is not committed to Git |
+| [data/sample-lerobot/](data/sample-lerobot/README.md) | LeRobot v2.1 single-episode sample, mirrored from the Hugging Face package: `metadata.json`, `info.json`, task/episode metadata, episode parquet, robot URDF, and three face-blurred camera videos |
+| [data/sample-rosbag/](data/sample-rosbag/README.md) | ROS 1 bag sample documentation; the 1.3 GB bag is downloaded from the Hugging Face sample repository |
+| [data/sample-ar5-raw-frames/](data/sample-ar5-raw-frames/README.md) | AR5 dual-arm raw per-frame sample documentation; the 6.9 GB ZIP archive is downloaded from the Hugging Face sample repository |
 | [data/task-summary-robot.csv](data/task-summary-robot.csv) | Real-robot teleoperation task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 66 task combinations |
 | [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 9 task combinations |

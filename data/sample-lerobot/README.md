@@ -2,6 +2,8 @@
 
 This directory contains a single-episode **LeRobot v2.1** sample from the real-robot teleoperation dataset. It is intended for developers who want to inspect the data structure, feature names, metadata, and camera streams before requesting a larger evaluation sample.
 
+The identical package is also published on Hugging Face, where it can be loaded directly with `datasets` / `lerobot`: [sample-lerobot/](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples/tree/main/sample-lerobot).
+
 The three camera videos are included after operator-face blurring. No other visual redaction was applied to this sample.
 
 ## Episode summary
@@ -51,4 +53,4 @@ The operator's face is visible at the right edge of the left-wrist camera in two
 
 ## Files not included
 
-The ROS bag sample is documented separately in [`../sample-rosbag/`](../sample-rosbag/README.md) and is distributed on request because of its size and collection metadata. HDF5, data-glove, and EGO-EXO samples are not yet included in this repository.
+The ROS bag sample and the AR5 raw per-frame sample are documented separately in [`../sample-rosbag/`](../sample-rosbag/README.md) and [`../sample-ar5-raw-frames/`](../sample-ar5-raw-frames/README.md); both are larger than the 100 MB per-file Git limit and are downloaded from the [Hugging Face sample repository](https://huggingface.co/datasets/Omnibotics-data/omnibotics-samples). HDF5, data-glove, and EGO-EXO samples are not yet included in this repository.
